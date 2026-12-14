@@ -1,0 +1,18 @@
+# Sorties de compilation Keil
+Objects/
+Listings/
+DebugConfig/
+*.uvguix.*
+*.bak
+*.dep
+*.lst
+*.o
+*.d
+*.crf
+*.axf
+*.hex
+*.htm
+*.map
+*.lnp
+*.sct
+*.build_log.htm
